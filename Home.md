@@ -8,8 +8,7 @@ JIRA Project board [here](https://projecttools.nordicsemi.no/jira/secure/RapidBo
 
 # Architecture 
 
-<img width="670" alt="image" src="https://user-images.githubusercontent.com/16656834/176778519-749ae550-1387-4803-906e-a214c2384aa6.png">
-
+<img width="654" alt="image" src="https://user-images.githubusercontent.com/16656834/176969837-f2f164d7-c133-4004-b33e-00fb75675ccf.png">
 
 Thingyworld relies on devices registered on an existing nRFCloud account. We use the apikey of a viewer account that is a member of the administrator account so read only operations are permitted. Credentials to access these accounts can be found on the AWS prod account in the SSM parameter store: 
 - [ThingyWorldCredentialsViewer](https://us-east-1.console.aws.amazon.com/systems-manager/parameters/ThingyWorldCredentialsViewer/description?region=us-east-1&tab=Table#list_parameter_filters=Name:Contains:Thingy) - Viewer account, thingyworld should be using the apikey from here
